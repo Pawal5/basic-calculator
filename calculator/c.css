@@ -1,0 +1,52 @@
+
+.game{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  grid-template-rows: repeat(4, 1fr);    /* 4 rows */
+  gap: 10px; /* spacing between boxes (optional) */
+  width: 400px;
+  height: 400px;
+  justify-content: center;
+  position: fixed;
+  left:500px;
+  top:200px;
+}
+
+.box {
+  background-color:skyblue;
+  color:white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border: 1px solid #333;
+  font-size: 2rem;
+}
+.result{
+    height: 100px;
+    width: 400px;
+    background-color: yellow;
+    position: fixed;
+    left:500px;
+    top:100px;
+    font-size: 2rem;
+    text-align:end;
+    border-radius: 5%;
+}
+.box:hover{
+    background-color: green;
+}
+#equals{
+    background-color: orange;
+}
+#cancel{
+  background-color: orange;
+}
+.op{
+  background-color: blue;
+}
+h1{
+  
+  margin-left: 600px;
+
+}
